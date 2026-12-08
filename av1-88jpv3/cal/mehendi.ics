@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BorakiRai//Avantika and Akansh//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mehendi-20270213@borakirai
+DTSTAMP:20261207T000000Z
+DTSTART:20270213T113000Z
+DTEND:20270213T153000Z
+SUMMARY:Mehendi & Mischief\, Avantika & Akansh
+LOCATION:Bora 11\, Yashwant Ghatge Nagar\, Pune 411007
+DESCRIPTION:Mehendi for Avantika & Akansh. 5:00 PM onwards\, followed by di
+ nner. Bora 11\, Yashwant Ghatge Nagar\, Pune 411007. Directions: https://m
+ aps.app.goo.gl/2nQ6XbMXA2agGffV7
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

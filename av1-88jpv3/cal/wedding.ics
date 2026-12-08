@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BorakiRai//Avantika and Akansh//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-20270215@borakirai
+DTSTAMP:20261207T000000Z
+DTSTART:20270215T110000Z
+DTEND:20270215T150000Z
+SUMMARY:Shubh Vivah\, the wedding of Avantika & Akansh
+LOCATION:Poolside\, JW Marriott Hotel Pune\, Senapati Bapat Road\, Pune
+DESCRIPTION:Baraat Procession and Swagat 4:30 PM\, Varmala 6:00 PM\, follow
+ ed by pheras and dinner. Poolside\, JW Marriott Hotel Pune. Directions: ht
+ tps://www.google.com/maps/search/?api=1&query=JW+Marriott+Hotel+Pune+Senap
+ ati+Bapat+Road
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

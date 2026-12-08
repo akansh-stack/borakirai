@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BorakiRai//Avantika and Akansh//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jhoom-20270214@borakirai
+DTSTAMP:20261207T000000Z
+DTSTART:20270214T133000Z
+DTEND:20270214T173000Z
+SUMMARY:JHOOM (Sangeet)\, Avantika & Akansh
+LOCATION:The Ballroom\, JW Marriott Hotel Pune\, Senapati Bapat Road\, Pune
+DESCRIPTION:Sangeet for Avantika & Akansh. 7:00 PM onwards at The Ballroom\
+ , JW Marriott Hotel Pune. Directions: https://www.google.com/maps/search/?
+ api=1&query=JW+Marriott+Hotel+Pune+Senapati+Bapat+Road
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
