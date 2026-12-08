@@ -1,0 +1,194 @@
+BorakiRai Mother Site: credits for media
+========================================
+
+v9.1 (8 Dec 2026, text updates on the invitation card and in the footer) adds no new media.
+
+v9 (8 Dec 2026, the smooth-flick Mother) adds no new media.
+
+v8 (8 Dec 2026, the optimised Mother) adds no new media. The fonts are now served with the site instead of from
+Google's servers; the files are the ones Google Fonts serves. The grand version of the Blessings finale's music
+(cue-closing_grand.mp3, pickup-closing_grand.mp3) is no longer used and is not published.
+
+The Mother Site (the master version, after v7.5) adds no new media. Shubh Vivah's finale now also uses media the site
+already had: Lemons & Clouds' powder bursts, its lilies, orchids and frangipani (see "Photographs (Wikimedia
+Commons)"), its petals, and the gold petals from the top of the page. The four calendar files (assets/cal) are our own.
+v7.5 shortened Shubh Vivah's finale sky film: it ends with the white willow (see "Shubh Vivah"). v7.4 added real
+photographs: the six treats in the Kolkata vs Pune game, and the lilies, orchids and frangipani that fall in Lemons &
+Clouds. v7.1 changed the finales' music (see "Sound recordings").
+
+What's real in this build: footage from Pexels and Pixabay and sound recordings from Pixabay, cut down, re-graded and
+re-cut for this site.
+The rest is made in code: renders, sprites and drawings.
+- No AI image or video models.
+- No people, faces, film stills, brands or watermarks appear in any clip used.
+
+Real footage (Pexels and Pixabay)
+---------------------------------
+Pexels clips are used under the Pexels License: free to use and modify, and attribution is not required.
+Full terms: https://www.pexels.com/license/
+Pixabay clips and sounds are used under the Pixabay Content License: free to use and modify, attribution not required,
+not to be sold or redistributed on their own. Summary: https://pixabay.com/service/license/
+We credit them anyway. None of the Pixabay items used is marked as AI-generated.
+
+Shubh Vivah
+- The pool under the lotuses (assets/v/pool-*.mp4):
+  "Gentle Sunset Reflections on Calm Ocean Waves" by †reny aleksa
+  https://www.pexels.com/video/30837619/
+  Cropped, re-graded to dusk, looped.
+- The finale sky (assets/v/fw-*.mp4): one film composed from several real displays, keyed to light on black.
+  Since v7.5 it ends at 8 s with the white willow, eased out; its last clip (long rising streaks over falling gold)
+  is cut, so the falling gold no longer appears:
+  "Spectacular Nighttime Fireworks Display" by James Cheney, https://www.pexels.com/video/34192632/ (computers)
+  "Fireworks Exploding in Sky at Night" by R Λ F O, https://www.pexels.com/video/10228856/ (phones)
+  "Fireworks in the dark with some sparkles" by 정규송 Nui MALAMA, https://www.pexels.com/video/18686281/
+  "Fireworks" by Arjun Majhi, https://www.pexels.com/video/17735952/
+  "Firework, Explosive, Star" by tommyvideo, Pixabay video 121793 (the golden chrysanthemum)
+  "Particles, Rain, Stars" by osmo_create, Pixabay video 102436 (the falling gold; no longer in the film since v7.5)
+- The cold pyro fountains (assets/s/pyro.webp):
+  "Fireworks" by Shashank Kumawat
+  https://www.pexels.com/video/963206/
+  Haze removed, sparks re-coloured white-gold, cut into a 24-frame loop.
+- The havan fire (assets/s/fire.webp):
+  "A Blazing Fire Against Black Background" by Monsieur Sylvain
+  https://www.pexels.com/video/5659678/
+  Shaped to the havan kund, 32-frame loop.
+- The diya and candle flames, used in several sections (assets/s/flame.webp):
+  "Close-Up Video of a Lighted Candle" by Miguel Á. Padriñán
+  https://www.pexels.com/video/5555355/
+  Flame isolated, wax removed, 32-frame loop.
+
+Shubh Vivah and JHOOM
+- Smoke: the coloured smoke behind the mandap, and the incense burner's smoke and haze in JHOOM (assets/s/puff.webp):
+  "Smoke Over Dark Background" by Kmeel.com Videos
+  https://www.pexels.com/video/6894947/
+  Eight puffs cut from single frames with soft edges. They are tinted in the page.
+
+Our story
+- The living Milky Way (assets/v/galaxy-*.mp4, posters assets/p/galaxy-*.webp):
+  "Milky Way on Space" by Borys Zaitsev
+  https://www.pexels.com/video/12336972/
+  Rotated, re-graded to wine and gold, looped.
+
+The celebrations' finales (v7)
+- Lemons & Clouds, the powder bursts (assets/s/burst2.webp; v7.2, softened from assets/s/burst.webp so it reads as
+  airborne powder):
+  "Explosion of colors" by TREEDEO.ST
+  https://www.pexels.com/video/16044309/
+  Sixteen frames keyed to white powder with its own streaks and shading; tinted turmeric, deep yellow, marigold and white
+  in the page.
+- JHOOM, the stage fog and falling gold (assets/v/jfx-*.mp4; no longer played since v7.2, the confetti is drawn in code):
+  "White soft liquid nitrogen steam" by cottonbro studio, https://www.pexels.com/video/9694233/ (mirrored from both sides)
+  "Particles, Rain, Stars" by osmo_create, Pixabay video 102436
+- JHOOM, the stage beams (assets/s/beam.webp):
+  "Spotlight, Stage, Light, Dark" by flutie8211, Pixabay video 337428
+  One beam through haze, re-cut and tinted in the page.
+
+Photographs (Wikimedia Commons), v7.4
+-------------------------------------
+Each photograph is cropped, cut out from its background and resized for the site. The cut-outs are adaptations of
+the originals and are shared under the same licence as each original (CC BY-SA: https://creativecommons.org/licenses/by-sa/4.0/
+and the versions linked below).
+
+The game's treats (assets/s/treats.webp)
+- Rosogolla: "Rasgulla.jpg" by HrichikHv, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Rasgulla.jpg
+- Mishti doi: "Mishti Doi.jpg" (Mishti Doi on a Hot Summer Day) by Kirti Poddar, CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Mishti_Doi.jpg (https://creativecommons.org/licenses/by/2.0/)
+- Jhalmuri: "Bangladeshi Jhalmuri 20220331.jpg" by MdsShakil, CC BY-SA 4.0; the lettering on the paper scoop is painted out
+  https://commons.wikimedia.org/wiki/File:Bangladeshi_Jhalmuri_20220331.jpg
+- Vada pav: "Vada Pav, Mumbai.JPG" by Amanbedi1, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Vada_Pav,_Mumbai.JPG
+- Misal pav: "Misal ani pav.jpg" by Nitinberlekar, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Misal_ani_pav.jpg
+- Bakarwadi: "Bakarwadi-pune-maharashtra-001.jpg" by Abhijeet Chandankhede, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Bakarwadi-pune-maharashtra-001.jpg
+
+Lemons & Clouds, the falling flowers and petals (assets/s/flora.webp)
+- Orange lily: "Lilium 2 - kwiat.JPG" by Lestat (Jan Mehlich), CC BY-SA 2.5
+  https://commons.wikimedia.org/wiki/File:Lilium_2_-_kwiat.JPG (https://creativecommons.org/licenses/by-sa/2.5/)
+- White lily: "Lys1731.pp.jpg" by Paulparadis, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Lys1731.pp.jpg
+- Yellow orchid: "Oncidium Varicosum03.JPG" by Calyponte, CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Oncidium_Varicosum03.JPG (https://creativecommons.org/licenses/by-sa/3.0/)
+- Pale yellow orchid: "Phalaenopsis orchidee (actm) 03.jpg" by Agnes Monkelbaan, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Phalaenopsis_orchidee_(actm)_03.jpg
+- Frangipani and its bud: "White Plumeria from Kannur - Kerala.jpg" by Mullookkaaran, CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:White_Plumeria_from_Kannur_-_Kerala.jpg (https://creativecommons.org/licenses/by-sa/3.0/)
+- Yellow lily: "Кронштадтское шоссе, цветник у дома 32 01.jpg" by Ekaterina Borisova, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Кронштадтское_шоссе,_цветник_у_дома_32_01.jpg
+- The single orange, yellow and frangipani petals are cut from the same photographs; the other fine petals are the
+  site's own petals (assets/s/petals2.webp) tinted saffron, haldi yellow and orange in the page.
+
+Sound recordings
+----------------
+v7.1: each finale is a new recording made at Chanakya's tempo (140 BPM) and in its key (D), so it can land exactly on the
+song's beat: assets/a/beat/cue-*.mp3, each with a one-bar lead-in, assets/a/beat/pickup-*.mp3. They are composed and
+mixed in code from the recordings below. They replace v7's pre-mixed tracks (assets/a/fin-*.mp3), which v7.1 no longer
+plays.
+
+Pixabay Content License (free to use and modify, attribution not required; numbers are Pixabay sound IDs):
+- The shankh (conch): 327689 by Arunangshu Banerjee; 79022 by freesound_community.
+- Fireworks: 419025, 419026, 419028, 419030 and 419033 by DRAGON-STUDIO; 371030 by TommyLynn; 202928 by Alex_Jauk.
+- Parrots and wings: 88486, 26716, 77058, 6277 and 14763 by freesound_community; 11640 by Prettysleepy Art.
+- Drone, dhol and crowd: 58904 by freesound_community; 244254 by thejenishghaadiya_; 406646 by DRAGON-STUDIO.
+Public domain (CC0): the tabla, dholak, dhol, tasha, bells, gongs, glockenspiel and other percussion come from the
+Versilian Community Sample Library (github.com/sgossner/VCSL) and the Sonic Pi sample set (github.com/sonic-pi-net/sonic-pi).
+
+v7's finale tracks (no longer played in v7.1) and the parrots' tap sound (assets/a/parrot.mp3, still used) were cut from
+these Pixabay recordings:
+- Shubh Vivah: "Hindu Ritual Conch Sound – Three Sacred Blows" by Arunangshu Banerjee (327689); "Indian Temple Bell"
+  (68150), "drum_sehnai_joyful" (49476), "Sparkler" (19831), "fire-whoosh" (85834), "fireworks close" (29630) and
+  "fireworkblast" (106275) by freesound_community; "Pooja Bell Fast" by T RAVIRAJ (415391); "Dhol beats" by Mister
+  Minocha (141224); "1gift-confetti" by u_jspnqv1glx (447240); "Fireworks" by LoLa Joy (379667); "Firework Explosion
+  With Echo" by Alexander Jauk (147321); "Explosion #3" by Gearpile (386885).
+- JHOOM: "Gong Boom" (644160) and "Whoosh Velocity" (383019) by Jurij; "Dhol" by Abhishek Singh (188770); "Clapping
+  jingle" by Tomáš Herudek (257484); "Tabla 1" by Astro Pankaj Seth (489537); "Harmonium Sound Effect 02" by Subhasis
+  Mandal (320845); "Magic sparkle" by LIECIO (190030).
+- Lemons & Clouds: "Burst" (128424), "Whoosh End" (384629) and "Whoosh Bamboo" (389752) by Jurij; "Dhol beats" by Mister
+  Minocha (141224); "drum_sehnai_joyful" (49476); "1gift-confetti" (447240); "Magic sparkle" (190030).
+- Mehendi & Mischief: "Birds taking off fly" (6277), "Pigeons flying" (6351), "Parrots" (88486), "Parrots in tree"
+  (77185), "wingflap_fast-2" (77739), "Wing flaps doves fly away NOTL 181225" (14719) and "Parrot" (80775) by
+  freesound_community; "Magic sparkle" (190030).
+- The closing: "Indian Temple Bell" (68150), "Pooja Bell Fast" (415391), "Magic sparkle" (190030), "drum_sehnai_joyful"
+  (49476).
+
+Made in code (by Claude, Anthropic, with Akansh Bora; numpy, OpenCV and ffmpeg)
+--------------------------------------------------------------------------------
+- assets/v/bokeh-*.mp4: gold dust and lens bokeh drifting up behind the scroll (no longer played since v7.2)
+- assets/v/clouds-*.mp4: pastel cumulus time-lapse for Lemons & Clouds
+- assets/v/dusk-*.mp4: dusk sky time-lapse for Shubh Vivah
+- assets/s/petals.webp: rose petals, marigold petals and heads, jasmine, rice and gold leaf
+- assets/s/flowers.webp: large marigolds and jasmine for the game's finale shower (replaced in v7.2)
+- assets/s/flowers2.webp and assets/s/petals2.webp (v7.2): new marigold heads, ruffled petal by petal, for the
+  celebrations' finales and the game's end (its jasmine also falls in JHOOM's finale); the rest of petals2 is petals.webp
+  unchanged. Since v7.4 Lemons & Clouds no longer uses the marigolds.
+- The opening: the turning gold mandala (three rings, with paisleys since v7.3), drawn in code
+- JHOOM's finale (v7.3): the foil confetti, sequins, stars, glitter and metallic streamers, drawn in code
+- assets/s/powder.webp: turmeric powder puff
+- assets/t/velvet.webp: crushed velvet behind the scroll
+- assets/s/parrot.webp: the rose-ringed parakeets in flight (eight wing-beat frames, drawn in the site's own parrot style)
+- The haldi katoris, the closing's brass diyas, the henna vines, the lemons, feathers, sky lanterns, sparks and the
+  rituals' lights are drawn in code.
+- Lemons & Clouds' extra butterflies in the finale (v7.4) are the section's own drawn butterflies, turned into little
+  pictures in the page.
+- Posters (assets/p/): a still from each loop, plus a soft, blurred first look.
+- The Pune skyline, the hill, the Nizami incense burner, the parasols, the marigold ladis and all other drawings are vector
+  drawings made in code.
+
+Unchanged
+- The song is CHANAK INSTRUMENTAL.mp3, as before.
+- The fonts are the same Google Fonts files as before, now served with the site itself (assets/f/, see "Fonts").
+
+Fonts
+-----
+- Fredoka: Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)
+- Great Vibes: Copyright 2010 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)
+- Jost: Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost) Jost-Italic[wght].ttf: Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)
+- Newsreader: Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader) Newsreader-Italic[opsz,wght].ttf: Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)
+- Pinyon Script: Copyright 2022 The PinyonScript Project Authors (https://github.com/SorkinType/Pinyon)
+- Rozha One: Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)
+- Sacramento: Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name 'Sacramento'
+- Tiro Devanagari Sanskrit: Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo) TiroDevanagariSanskrit-Italic.ttf: Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo)
+- All under the SIL Open Font License, Version 1.1. The licence and these notices are in assets/f/OFL.txt.
+- Source: Fontsource 5.3.1 npm packages (built from the Google Fonts API): Jost v20, Fredoka v17, Newsreader v26,
+  Great Vibes v21, Pinyon Script v24, Rozha One v17, Sacramento v17, Tiro Devanagari Sanskrit v7.

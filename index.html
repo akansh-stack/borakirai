@@ -2,21 +2,43 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Coming soon</title>
+<meta name="theme-color" content="#FCF6E3">
+<title>BorakiRai</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BorakiRai">
+<meta property="og:title" content="BorakiRai">
+<link rel="preload" href="/assets/f/rozha-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/f/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  html, body { height: 100%; margin: 0; }
-  body {
-    display: flex; align-items: center; justify-content: center;
-    background: #f8f3ea; color: #6b5b45;
-    font-family: Georgia, "Times New Roman", serif;
-    text-align: center;
-  }
-  p { font-size: clamp(1.4rem, 5vw, 2.2rem); letter-spacing: 0.08em; margin: 0; }
+@font-face { font-family: 'Rozha One'; font-style: normal; font-weight: 400; font-display: swap; src: url(/assets/f/rozha-one-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/assets/f/newsreader-latin-opsz-normal.woff2) format('woff2'); }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  min-height: 100vh; min-height: 100svh; box-sizing: border-box;
+  display: grid; place-items: center;
+  padding: max(40px, env(safe-area-inset-top)) 28px max(40px, env(safe-area-inset-bottom));
+  background: radial-gradient(120% 90% at 50% 40%, #FFFBEE 0%, #FCF6E3 55%, #F3E7CB 100%);
+  color: #3F4114; text-align: center;
+  font: 400 clamp(18px, 4.8vw, 22px)/1.6 "Newsreader", "Iowan Old Style", Georgia, serif;
+}
+main { max-width: 30em; }
+.mark { margin: 0; font: 400 clamp(56px, 15vw, 104px)/.95 "Rozha One", "Bodoni 72", Didot, Georgia, serif; letter-spacing: .01em; color: #3F4114; }
+.mark span { color: #86631A; }
+.rule { width: 72px; height: 1px; margin: 26px auto 24px; background: linear-gradient(90deg, rgba(185, 138, 44, 0), #B98A2C 50%, rgba(185, 138, 44, 0)); }
+p { margin: 0; text-wrap: balance; }
+p + p { margin-top: 14px; }
 </style>
 </head>
 <body>
-  <p>Coming soon</p>
+<main>
+  <h1 class="mark">Bora<span>ki</span>Rai</h1>
+  <div class="rule" aria-hidden="true"></div>
+  <p>This is where all the details of Avantika&nbsp;&amp;&nbsp;Akansh's wedding are hosted.</p>
+  <p>You will have received your personal invitation link.</p>
+  <p>For any help, please contact the Guest Concierge number shared with you.</p>
+</main>
 </body>
 </html>
