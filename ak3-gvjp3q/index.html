@@ -1491,6 +1491,7 @@ try { if (window.CSS && CSS.registerProperty) { [['--vb', '<angle>', '0deg'], ['
     <li style="--i:2"><a href="#game">Kolkata vs Pune</a></li>
     <li style="--i:3"><a href="#travel">Getting here</a></li>
     <li style="--i:4"><a href="#updates">Updates</a></li>
+    <li style="--i:5"><a href="#contact">Contact us</a></li>
   </ul>
   <p class="menu-foot">Akansh &amp; Avantika, 14 February 2027, Pune</p>
 </nav>
@@ -1583,7 +1584,7 @@ try { if (window.CSS && CSS.registerProperty) { [['--vb', '<angle>', '0deg'], ['
           </div>
           <p class="ev-month" aria-hidden="true">February 2027</p>
           <ul class="ev-rows">
-            <li><svg class="ic" aria-hidden="true"><use href="#i-time"/></svg><div><b>Time</b><span>7:00 PM onwards</span></div></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-time"/></svg><div><b>Time</b><span>7:00 PM onwards</span><span class="sub">Followed by dinner</span></div></li>
             <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><div><b>Venue</b><span class="vl">The Ballroom</span><span class="vl">JW Marriott Hotel</span><span class="vl">Senapati Bapat Road, Pune</span></div></li>
             <li><svg class="ic" aria-hidden="true"><use href="#i-attire"/></svg><div><b>Suggested Attire</b><span>Glitzy &amp; Glamorous</span></div></li>
           </ul>
@@ -1795,6 +1796,26 @@ try { if (window.CSS && CSS.registerProperty) { [['--vb', '<angle>', '0deg'], ['
       <p class="upd-live">Live updates</p>
       <h2 class="sec-title">Updates</h2>
       <p class="upd-text">All important announcements will be posted right here, so keep this link handy.</p>
+    </div>
+  </section>
+
+  <div class="seam" aria-hidden="true"><b></b><i></i></div>
+  <section class="contact" id="contact" data-scene="calm">
+    <div class="wrap">
+      <h2 class="sec-title">Contact us</h2>
+      <p class="sec-lede">Have a question? Here is who to call for what.</p>
+      <div class="directory">
+        <p class="dir-head">Who to call</p>
+        <ul class="dir-list">
+          <li class="dir-row">
+            <span class="dir-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 18h17"/><path d="M5.5 18a6.5 6.5 0 0 1 13 0"/><path d="M12 11.5V9M10.4 9h3.2"/><path d="M2.5 20.5h19"/></svg></span>
+            <div class="dir-main"><h3>Guest Concierge</h3><p>For any assistance or special requests before or during the&nbsp;events</p></div>
+            <div class="dir-ppl">
+              <div class="dir-who tbd" data-number=""><p class="dir-name">Name to be added</p><p class="dir-num">Number to be added</p></div>
+            </div>
+          </li>
+        </ul>
+      </div>
     </div>
   </section>
 </main>
@@ -7502,7 +7523,7 @@ REAL.intro(); REAL.story();
 const JW = 'JW Marriott Hotel Pune, Senapati Bapat Road, Pune';
 // v8: start and end times in UTC (India is UTC+5:30): JHOOM 7-11 pm
 const EV = {
-  jhoom: { t: 'JHOOM (Sangeet), Akansh & Avantika', s: '20270214T133000Z', e: '20270214T173000Z', loc: 'The Ballroom, JW Marriott Hotel Pune, Senapati Bapat Road, Pune', d: 'Sangeet for Akansh & Avantika. 7:00 PM onwards at The Ballroom, JW Marriott Hotel Pune. Directions: https://www.google.com/maps/search/?api=1&query=JW+Marriott+Hotel+Pune+Senapati+Bapat+Road' },
+  jhoom: { t: 'JHOOM (Sangeet), Akansh & Avantika', s: '20270214T133000Z', e: '20270214T173000Z', loc: 'The Ballroom, JW Marriott Hotel Pune, Senapati Bapat Road, Pune', d: 'Sangeet for Akansh & Avantika. 7:00 PM onwards, followed by dinner. The Ballroom, JW Marriott Hotel Pune. Directions: https://www.google.com/maps/search/?api=1&query=JW+Marriott+Hotel+Pune+Senapati+Bapat+Road' },
 };
 const enc = encodeURIComponent;
 const isoZ = s => `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}T${s.slice(9, 11)}:${s.slice(11, 13)}:${s.slice(13, 15)}Z`;
