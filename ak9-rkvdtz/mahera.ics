@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BorakiRai//Akansh and Avantika//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mahera-20270214@borakirai
+DTSTAMP:20261219T000000Z
+DTSTART:20270214T050000Z
+DTEND:20270214T083000Z
+SUMMARY:Blessings Before Forever (Mahera\, Ganesh Puja & Kumkum)\, Akansh &
+  Avantika
+LOCATION:Banquet Hall\, Ambience Hotel\, Lakaki Road\, Model Colony\, Pune
+DESCRIPTION:Ganesh Puja and Kumkum Ceremony 10:30 to 11:30 AM\, Mahera Cere
+ mony 11:30 AM onwards\, followed by lunch. Banquet Hall\, Ambience Hotel\,
+  Lakaki Road\, Model Colony\, Pune. Directions: https://www.google.com/map
+ s/search/?api=1&query=The+Ambience+Hotel%2C+Lakaki+Road%2C+Model+Colony%2C
+ +Shivajinagar%2C+Pune+411016
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
