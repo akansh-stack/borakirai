@@ -1,6 +1,22 @@
 BorakiRai Mother Site: credits for media
 ========================================
 
+v10 (21 Dec 2026, the new section "Blessings Before Forever": Mahera, Ganesh Puja & Kumkum) adds no
+photographs or footage. Its haveli is made in code: the lime-plaster walls and painted frieze, the moli arch and its
+marigolds, the bandhanwar and ladis, the brass Ganesh plaque, Shubh and Labh (outlines taken from Tiro Devanagari
+Sanskrit, already served with the site), the jharokhas and sunlight, the fresco panels, the brass elephants, bells and
+samai, the urli, the puja chowki, the four silver trunks and their gifts, and the Mandana floor. Its finale (the coin
+fountains, the dancing gifts, the coins, bangles and moli threads, the bandhej chunaris floating across) is drawn in
+code too; the marigold heads that fall are the site's own (assets/s/flowers2.webp; the white ones are its yellow
+marigold recoloured in the browser), as are the petals (assets/s/petals2.webp) and the samai flames (assets/s/flame.webp).
+Its title is set in one more OFL font, Yeseva One (see "Fonts").
+Its finale music (assets/a/beat/cue-mahera.mp3 and pickup-mahera.mp3, one bar's pickup and six bars at Chanakya's
+140 BPM in D, ending on a tihai) is composed and mixed in code from public-domain (CC0) recordings: timpani (as the
+nagada), bass drum, frame drum, tom, claves, tambourine, sleigh bells, hand chimes, brake drum, crash and suspended
+cymbals and wind chimes from the Versilian Community Sample Library (github.com/sgossner/VCSL), and tabla from the
+Sonic Pi sample set (github.com/sonic-pi-net/sonic-pi). The coins and their fountains, glass bangles, brass thali,
+temple hand-bell, morchang, the cloths' swish and the bursts are modelled in code. It uses no Pixabay recordings.
+
 v9.1 (8 Dec 2026, text updates on the invitation card and in the footer) adds no new media.
 
 v9 (8 Dec 2026, the smooth-flick Mother) adds no new media.
@@ -189,6 +205,7 @@ Fonts
 - Rozha One: Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)
 - Sacramento: Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name 'Sacramento'
 - Tiro Devanagari Sanskrit: Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo) TiroDevanagariSanskrit-Italic.ttf: Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo)
+- Yeseva One: Copyright 2012 The Yeseva One Project Authors (lemonad@jovanny.ru), with Reserved Font Name "Yeseva"
 - All under the SIL Open Font License, Version 1.1. The licence and these notices are in assets/f/OFL.txt.
 - Source: Fontsource 5.3.1 npm packages (built from the Google Fonts API): Jost v20, Fredoka v17, Newsreader v26,
   Great Vibes v21, Pinyon Script v24, Rozha One v17, Sacramento v17, Tiro Devanagari Sanskrit v7.
